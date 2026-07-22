@@ -1,4 +1,4 @@
-name: CI/CD Pipeline - Brain Frontend
+name: CI Pipeline - Brain Frontend
 
 on:
   push:
@@ -28,7 +28,7 @@ jobs:
 
   deploy-to-vercel:
     needs: build-and-test
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && secrets.VERCEL_TOKEN != ''
     runs-on: ubuntu-latest
 
     steps:
