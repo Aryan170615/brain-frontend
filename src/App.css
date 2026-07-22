@@ -1,0 +1,4 @@
+@import "tailwindcss";
+#myUniqueDiv {
+  box-sizing: content-box; /* reset to default */
+}
