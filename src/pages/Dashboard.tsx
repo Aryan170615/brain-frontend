@@ -168,7 +168,7 @@ export function Dashboard() {
                                 placeholder="Search title, URL, tags..."
                                 value={searchQuery}
                                 onChange={(e) => setSearchQuery(e.target.value)}
-                                className="w-full pl-9 pr-3 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500 shadow-sm"
+                                className="w-full pl-9 pr-3 py-2 text-white rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500 shadow-sm"
                             />
                         </div>
 
